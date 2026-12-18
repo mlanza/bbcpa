@@ -26,20 +26,21 @@
 - Jesus did the same — he taught in riddles and parables when he could have spoken plainly
 - Why do you suppose he chose that?
 
-## Jesus Teaches in Riddles — On Purpose
+## Jesus Teaches in Riddles?
 
 - Parables are not accidents of communication
-- He teaches indirectly because the issue is not intelligence — it is willingness
+- **He teaches indirectly because the issue is not intelligence — it is willingness**
 - The heart is the root issue, not the mind
 
-- The parable of the sower
+- The parable of the sower (read it)
   - We focus on the sower. Jesus wants us to look at the soils.
   - The question is not "Where is God sowing?" but "Which soil am I?"
   - Good soil: hears, understands, bears fruit
   - The posture required: inclining the heart toward understanding
+  - The more defensible claim is that spiritual resistance can prevent someone from receiving truth, even when the truth is understandable.
 
 - Why this method?
-  - Because he is speaking to those whose hearts are inclined to lean in
+  - Because he is speaking to those whose hearts are inclined to **lean in**
   - He reveals truth to those willing to seek it
   - He conceals it from those who have already decided not to listen
 

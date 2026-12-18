@@ -54,7 +54,7 @@ In Matthew 13, the disciples ask Jesus why He speaks in parables.
 
 Jesus answers by quoting Isaiah: people hear but do not understand, see but do not perceive, because their hearts have grown dull.
 
-The video emphasizes that Jesus identifies the heart as the root issue.
+Jesus identifies the heart as the root issue.
 
 Parables reveal truth to those who are humble and hungry, while concealing it from those who have already decided not to listen.
 
